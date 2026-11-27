@@ -5,7 +5,7 @@ body {
 }
 
 h1 {
-  color: #2563eb;
+  color: #9cadd3;
 }
 
 button {
@@ -15,4 +15,22 @@ button {
   border: none;
   border-radius: 6px;
   cursor: pointer;
+}
+
+#chart svg {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+}
+#chart .bar {
+  fill: #2563eb;
+}
+#chart .bar:hover {
+  fill: #1d4ed8;
+}
+#chart .label {
+  font-size: 12px;
+  text-anchor: middle;
+  fill: #333;
 }
